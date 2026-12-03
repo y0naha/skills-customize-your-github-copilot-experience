@@ -1,19 +1,34 @@
 
-# 🎮 Desafio: Jogo da Forca
+# 📘 Atividade: Jogo da Forca em Python
 
-Construa o clássico jogo de adivinhar palavras usando strings, loops e entrada de dados do usuário em Python.
+## 🎯 Objetivo
 
-## 🎯 O Que Você Vai Construir
+Construa um jogo da Forca em Python para praticar manipulação de strings, listas, seleção aleatória, loops, condicionais e entrada de dados do usuário.
 
-Crie um jogo da Forca onde os jogadores adivinham letras para revelar uma palavra oculta antes de esgotar as tentativas.
+## 📝 Tarefas
 
-**Habilidades praticadas:** Manipulação de strings, loops, condicionais, seleção aleatória
+### 🛠️ Montar uma rodada de jogo
 
-## ✅ Requisitos Obrigatórios
+#### Descrição
+Prepare uma rodada em que o programa escolhe uma palavra aleatoriamente e mostra ao jogador as letras que ainda precisam ser descobertas.
 
-Seu jogo deve:
-- Selecionar palavras aleatoriamente de uma lista predefinida
-- Aceitar palpites de letras e mostrar o progresso atual (formato _ _ _)
-- Rastrear tentativas incorretas restantes
-- Encerrar quando a palavra for adivinhada ou as tentativas esgotarem
-- Exibir mensagens de vitória/derrota
+#### Requisitos
+O programa concluído deve:
+
+- Manter uma lista predefinida com pelo menos três palavras.
+- Selecionar aleatoriamente uma palavra da lista no início da rodada.
+- Mostrar cada letra não descoberta como um sublinhado, separado dos demais (por exemplo, `_ _ _ _` para uma palavra de quatro letras).
+
+### 🛠️ Processar palpites e concluir a partida
+
+#### Descrição
+Solicite palpites de letras até o jogador descobrir a palavra ou esgotar as tentativas incorretas disponíveis.
+
+#### Requisitos
+O programa concluído deve:
+
+- Solicitar um palpite de uma letra por vez.
+- Revelar todas as posições em que a letra aparece e manter visíveis as letras já descobertas.
+- Rastrear e exibir quantas tentativas incorretas restam, reduzindo esse número quando o palpite não estiver na palavra.
+- Encerrar a partida quando a palavra for descoberta ou não restarem tentativas incorretas.
+- Exibir uma mensagem de vitória ou derrota; em caso de derrota, revelar a palavra escolhida.
