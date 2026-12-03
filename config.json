@@ -72,6 +72,20 @@
           "type": "python"
         }
       ]
+    },
+    {
+      "id": "fastapi-api-testing",
+      "title": "Testing FastAPI APIs with pytest",
+      "description": "Write automated tests for FastAPI endpoints with pytest and TestClient",
+      "path": "assignments/fastapi-api-testing",
+      "dueDate": "2026-12-10",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "starter-code.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
